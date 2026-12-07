@@ -152,6 +152,48 @@
     .dos-columnas { flex-direction: column; gap: 16px; }
     figure img { max-height: 38vh; }
   }
+
+  /* ---------- Descarga del informe ---------- */
+  #nav .descarga {
+    position: absolute; right: 16px;
+    display: flex; gap: 8px;
+  }
+  #nav .descarga a {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: #ffffff; color: #1f3864; text-decoration: none;
+    border: 1px solid #2e74b5; border-radius: 4px;
+    padding: 7px 12px; font-size: 13px; font-weight: bold;
+    font-family: Calibri, Arial, sans-serif;
+    white-space: nowrap;
+  }
+  #nav .descarga a:hover { background: #dbe5f1; }
+  #nav .descarga a.sec { border-color: #9bb7d4; color: #2e74b5; font-weight: normal; }
+
+  .botones-final {
+    display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
+    margin-top: 26px;
+  }
+  .botones-final a {
+    display: inline-block; background: #2e74b5; color: #ffffff;
+    text-decoration: none; padding: 11px 22px; border-radius: 5px;
+    font-size: 16px; font-weight: bold;
+    font-family: Calibri, Arial, sans-serif;
+  }
+  .botones-final a:hover { background: #1f3864; }
+  .botones-final a.sec {
+    background: #ffffff; color: #2e74b5; border: 1px solid #2e74b5;
+  }
+  .botones-final a.sec:hover { background: #dbe5f1; }
+
+  @media (max-width: 900px) {
+    #nav .descarga { position: static; margin-left: 4px; }
+    #nav .descarga a { padding: 6px 8px; font-size: 12px; }
+    #nav .descarga a .largo { display: none; }
+  }
+  @media (max-width: 620px) {
+    #contador { display: none; }
+    #nav .descarga a.sec { display: none; }
+  }
 </style>
 </head>
 <body>
@@ -570,6 +612,10 @@ df_registros = spark.read.csv("file:/C:/.../dataset_prediccion.csv",
       <div><span>Alumno:</span> Quispe Estrella, Joan Fernando</div>
       <div><span>Curso:</span> Proyecto Productivo IIB</div>
     </div>
+    <div class="botones-final">
+      <a href="informe/Informe_SIPREM_Joan_Quispe.pdf" download>&#128196; Descargar informe (PDF)</a>
+      <a class="sec" href="informe/Informe_SIPREM_APA7_Joan_Quispe.pdf" download>Versión APA 7</a>
+    </div>
     <p class="nota" style="margin-top:40px">
       Apache Spark 3.5.10 &middot; Hadoop 3.3.5 &middot; Python 3.11.9 &middot; Ejecución final: EXIT 0
     </p>
@@ -581,6 +627,12 @@ df_registros = spark.read.csv("file:/C:/.../dataset_prediccion.csv",
   <button id="anterior">&#9664; Anterior</button>
   <span id="contador">Diapositiva 1 de 18</span>
   <button id="siguiente">Siguiente &#9654;</button>
+  <div class="descarga">
+    <a href="informe/Informe_SIPREM_Joan_Quispe.pdf" download
+       title="Descargar el informe del proyecto en PDF">&#128196; <span class="largo">Informe PDF</span></a>
+    <a class="sec" href="informe/Informe_SIPREM_APA7_Joan_Quispe.pdf" download
+       title="Descargar la version APA 7">APA 7</a>
+  </div>
 </div>
 
 <div id="zoom"><img id="zoomImg" src="" alt="Ampliar"></div>
