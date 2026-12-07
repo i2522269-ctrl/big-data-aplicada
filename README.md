@@ -12,12 +12,9 @@ Abrir: https://i2522269-ctrl.github.io/big-data-aplicada/
 
 Navegación: flechas del teclado (← →), índice lateral y clic en los gráficos para ampliarlos.
 
-## Informes
+## Informe
 
-- [Informe del proyecto (PDF)](informe/Informe_SIPREM_Joan_Quispe.pdf) — versión sobre la plantilla institucional.
-- [Informe en formato APA 7 (PDF)](informe/Informe_SIPREM_APA7_Joan_Quispe.pdf) — Arial 12, doble espacio.
-
-Los botones **Informe PDF** y **APA 7** de la barra inferior permiten descargarlos directamente.
+[Informe del proyecto (PDF)](informe/Informe_SIPREM_Joan_Quispe.pdf)
 
 ## Contenido
 
