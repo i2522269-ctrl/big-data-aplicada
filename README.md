@@ -14,7 +14,7 @@ Navegación: flechas del teclado (← →), índice lateral y clic en los gráfi
 
 ## Informe
 
-[Informe del proyecto (PDF)](informe/Informe_SIPREM_Joan_Quispe.pdf)
+[Informe del proyecto (PDF)](informe/IDL2_Joan_Fernando_Quispe_Estrella.pdf)
 
 ## Contenido
 
